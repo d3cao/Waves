@@ -5,3 +5,6 @@ extension/test-results/
 extension/playwright-report/
 __pycache__/
 .venv/
+guia_tecnico_waves_vlibras.pdf
+*/.env
+.DS_Store
